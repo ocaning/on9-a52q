@@ -1,0 +1,31 @@
+{
+  "enYuksek": "1.3",
+  "sonKod": 10300,
+  "sira": 1,
+  "surumler": [
+    {
+      "no": "1.3",
+      "kod": 10300,
+      "durum": "yayinda",
+      "cihaz": "a52q",
+      "yayinTarihi": "2026-12-26T16:36:34Z",
+      "silinmeTarihi": null,
+      "boyut": 7637544753,
+      "sha256": "f524007989eceb34d8bdc84bbb2080486d2094e843bc6ba24ea86d53d4bd202e",
+      "md5": "5cb9a1cbd92ba21c5efe75e5cb878ef8",
+      "klasorId": "bfc9841e-fa57-48ed-b8e8-89253f1d217f",
+      "link": "https://gofile.io/d/NyMfb0LS",
+      "zip": {
+        "ad": "ON9_1.3_a52q.zip",
+        "id": "f81f4795-f061-4418-b881-038b58d86a1d"
+      },
+      "yenilikler": {
+        "ad": "Yenilikler_v1.3.txt",
+        "id": "e1a36fee-5b9f-45b2-bf1c-4b04ae7bc682",
+        "boyut": 3792,
+        "tr": "ON9, Galaxy A52 4G (a52q) için hazırlanmış, Android 17 tabanlı bir ROM. Bu, herkese açık ilk sürümü.\n\nGalaxy S23'ün stok yazılımı üzerine kuruldu. Kamera, ekran, ses ve bağlantı gibi donanım parçaları Samsung'un A52 ve A36 yazılımlarından alınıp bu telefona uyarlandı. Güvenlik yaması Ekim 2026.\n\nA52'YE UYARLANANLAR\n- Kamera: A52'nin merceklerine ve çekim kiplerine göre ayarlı, Eğlence modu içinde geliyor\n- Ekran altı parmak izi\n- Uyarlanır ekran hızı: ekran dururken 60 Hz, hareket olunca 90 Hz\n- Duvar kâğıtlı Always On Display\n- NFC, FM radyo, kişisel erişim noktası ve ekran yansıtma\n- Galeride ses silgisi, fotoğraf düzenleyicide Stil\n- Now Brief\n\nON9 AYARLARI\nAyarlar'ın ana sayfasında kendi satırı var. İçindekiler:\n- Kilit ekranında şarj gücü (watt) ve pil sıcaklığı\n- Durum çubuğunda ağ hızı\n- Animasyon hızı ve arka plan bulanıklığı\n- Hızlı panel için canlı bulanıklık\n- Uygulama gizleme\n- Seçilen oyunlara başka bir telefon modeli gösterme\n- Eski sürümü yenisinin üstüne kurma\nON9'un eklediği özellikler kapalı gelir, istediğini açarsın.\n\nGÜNCELLEME\nYeni sürümler ON9 Güncelleme uygulamasıyla telefona gelir. Samsung'un kendi güncelleyicisi ROM'un üstüne yazabileceği için çıkarıldı.\n\nBİLİNEN SINIRLAR\n- Bootloader açık olduğu için Samsung Cüzdan ve bazı banka uygulamaları çalışmayabilir.\n- WhatsApp'a yeni girişte numara doğrulaması takılabilir.\n- \"Hi Bixby\" ile sesli uyandırma yok, Bixby'nin kendisi duruyor.\n- Stok yazılımdan ya da başka bir ROM'dan geçiş Format Data ister, bu da telefondaki verileri siler.\n\nÇEKİRDEK VE KAYNAK\nON9 Kernel 1.6, Samsung'un A52 kaynağı temel alınarak derlendi ve KernelSU-Next içeriyor. Kaynağı GPL-2.0 ile açık:\nhttps://github.com/ocaning/ON9-Kernel-a52q\nEmeği geçenlerin listesi ON9 Ayarları > Hakkında sayfasında.\n\nON9 bağımsız bir projedir.",
+        "en": "ON9 is an Android 17 ROM for the Galaxy A52 4G (a52q). This is its first public release.\n\nIt is built on the stock Galaxy S23 firmware. The camera, display, audio and connectivity parts come from Samsung's A52 and A36 firmware and were adapted to this phone. Security patch: October 2026.\n\nADAPTED FOR THE A52\n- Camera set up for the A52's lenses and shooting modes, with Fun mode included\n- In-display fingerprint reader\n- Adaptive refresh rate: 60 Hz when the screen is still, 90 Hz when it moves\n- Always On Display with wallpaper\n- NFC, FM radio, mobile hotspot and screen mirroring\n- Audio eraser in Gallery and Style in the photo editor\n- Now Brief\n\nON9 SETTINGS\nIt has its own entry on the main Settings page. Inside:\n- Charging power (watts) and battery temperature on the lock screen\n- Network speed in the status bar\n- Animation speed and background blur\n- Live blur for the quick panel\n- App hiding\n- Showing a different phone model to games you choose\n- Installing an older app version over a newer one\nThe features ON9 adds are off by default, so you turn on the ones you want.\n\nUPDATES\nNew versions arrive through the ON9 Update app. Samsung's own updater was removed because it could overwrite the ROM.\n\nKNOWN LIMITS\n- Samsung Wallet and some banking apps may not work because the bootloader is unlocked.\n- Number verification may fail when you sign in to WhatsApp for the first time.\n- \"Hi Bixby\" voice wake-up is not available. Bixby itself is still there.\n- Moving from stock firmware or another ROM requires Format Data, which erases everything on the phone.\n\nKERNEL AND SOURCE\nON9 Kernel 1.6 is based on Samsung's A52 source and includes KernelSU-Next. The source is available under GPL-2.0:\nhttps://github.com/ocaning/ON9-Kernel-a52q\nCredits are listed in ON9 Settings > About.\n\nON9 is an independent project"
+      }
+    }
+  ]
+}
