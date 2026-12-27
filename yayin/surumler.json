@@ -1,15 +1,15 @@
 {
   "enYuksek": "1.3",
   "sonKod": 10300,
-  "sira": 1,
+  "sira": 2,
   "surumler": [
     {
       "no": "1.3",
       "kod": 10300,
-      "durum": "yayinda",
+      "durum": "silindi",
       "cihaz": "a52q",
       "yayinTarihi": "2026-12-26T16:36:34Z",
-      "silinmeTarihi": null,
+      "silinmeTarihi": "2026-12-27T19:08:23Z",
       "boyut": 7637544753,
       "sha256": "f524007989eceb34d8bdc84bbb2080486d2094e843bc6ba24ea86d53d4bd202e",
       "md5": "5cb9a1cbd92ba21c5efe75e5cb878ef8",
