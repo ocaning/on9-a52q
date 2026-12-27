@@ -1,6 +1,32 @@
 {
   "bicim": 1,
-  "sira": 2,
-  "son_kod": 10300,
-  "surumler": []
+  "sira": 3,
+  "son_kod": 10500,
+  "surumler": [
+    {
+      "ad": "1.5",
+      "kod": 10500,
+      "tarih": "2026-12-28",
+      "cihaz": "a52q",
+      "yenilikler": {
+        "tr": "- Kilit ekranındaki parmak izi ışığıyla ilgili bir eksik giderildi.\n- ON9 Güncelleme artık sürümleri sırayla kurar, en yeniye atlamaz.\n- Güncellemeler küçüldü: bütün ROM yerine yalnız değişen kısımlar iner. Bu güncelleme yaklaşık 1,3 MB.\n\nAyarlar ve veriler korunur. ON9 1.4 üzerine kurulur.",
+        "en": "- Fixed a gap in how the lock screen handles the fingerprint light.\n- ON9 Update now installs versions in order instead of jumping to the newest.\n- Updates are smaller: only the changed parts are downloaded, not the whole ROM. This one is about 1.3 MB.\n\nSettings and data are kept. Installs on top of ON9 1.4."
+      },
+      "paket": {
+        "dosya": "ON9_1.4-1.5_a52q.zip",
+        "boyut": 1342829,
+        "sha256": "ed7cb62eb26c8a7986f937235dac2d08758dd38fa96182793665683e8c32000f",
+        "gofile": "K5T0y5DX"
+      },
+      "yama": [
+        {
+          "kaynak_surum_kodu": 10400,
+          "dosya": "ON9_1.4-1.5_a52q.zip",
+          "boyut": 1342829,
+          "sha256": "ed7cb62eb26c8a7986f937235dac2d08758dd38fa96182793665683e8c32000f",
+          "gofile": "K5T0y5DX"
+        }
+      ]
+    }
+  ]
 }
