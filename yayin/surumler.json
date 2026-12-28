@@ -1,8 +1,42 @@
 {
-  "enYuksek": "1.5",
-  "sonKod": 10500,
-  "sira": 3,
+  "enYuksek": "1.6",
+  "sonKod": 10600,
+  "sira": 4,
   "surumler": [
+    {
+      "no": "1.6",
+      "kod": 10600,
+      "durum": "yayinda",
+      "cihaz": "a52q",
+      "yayinTarihi": "2026-12-28T20:49:04Z",
+      "silinmeTarihi": null,
+      "boyut": 7198956,
+      "sha256": "2f6eaa2dd3ecc0dfabace30c1b5f475f360f75a9ab2800d9ab07c35d0b179152",
+      "md5": "d47f6413e7adefc8d28e9f5f805d9d74",
+      "klasorId": "d27ec8ae-7690-4531-9355-0df7851a5064",
+      "link": "https://gofile.io/d/WVRooqBb",
+      "zip": {
+        "ad": "ON9_1.5-1.6_a52q.zip",
+        "id": "f5540b76-9446-4c12-a05e-35a64e1d318c"
+      },
+      "yenilikler": {
+        "ad": "Yenilikler_v1.6.txt",
+        "id": "f95520a2-1316-4a5b-9cb9-fe939b0f9ef8",
+        "boyut": 298,
+        "tr": "Hızlı ayarlar açılırken durumu değişmeyen düğmeler ve simgeler yeniden yüklenmez. Panel açılışındaki gereksiz iş azaltıldı.",
+        "en": "Quick settings no longer reloads buttons and icons whose state has not changed. Unnecessary work when the panel opens has been reduced."
+      },
+      "kucukZipler": [
+        {
+          "taban": 10500,
+          "ad": "ON9_1.5-1.6_a52q.zip",
+          "id": "f5540b76-9446-4c12-a05e-35a64e1d318c",
+          "boyut": 7198956,
+          "sha256": "2f6eaa2dd3ecc0dfabace30c1b5f475f360f75a9ab2800d9ab07c35d0b179152",
+          "md5": "d47f6413e7adefc8d28e9f5f805d9d74"
+        }
+      ]
+    },
     {
       "no": "1.5",
       "kod": 10500,
