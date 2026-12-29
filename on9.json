@@ -1,32 +1,6 @@
 {
   "bicim": 1,
-  "sira": 5,
+  "sira": 6,
   "son_kod": 10600,
-  "surumler": [
-    {
-      "ad": "1.6",
-      "kod": 10600,
-      "tarih": "2026-12-28",
-      "cihaz": "a52q",
-      "yenilikler": {
-        "tr": "Hızlı ayarlar açılırken durumu değişmeyen düğmeler ve simgeler yeniden yüklenmez. Panel açılışındaki gereksiz iş azaltıldı.",
-        "en": "Quick settings no longer reloads buttons and icons whose state has not changed. Unnecessary work when the panel opens has been reduced."
-      },
-      "paket": {
-        "dosya": "ON9_1.5-1.6_a52q.zip",
-        "boyut": 7198956,
-        "sha256": "2f6eaa2dd3ecc0dfabace30c1b5f475f360f75a9ab2800d9ab07c35d0b179152",
-        "gofile": "WVRooqBb"
-      },
-      "yama": [
-        {
-          "kaynak_surum_kodu": 10500,
-          "dosya": "ON9_1.5-1.6_a52q.zip",
-          "boyut": 7198956,
-          "sha256": "2f6eaa2dd3ecc0dfabace30c1b5f475f360f75a9ab2800d9ab07c35d0b179152",
-          "gofile": "WVRooqBb"
-        }
-      ]
-    }
-  ]
+  "surumler": []
 }
