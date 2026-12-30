@@ -1,8 +1,42 @@
 {
-  "enYuksek": "1.6",
-  "sonKod": 10600,
-  "sira": 8,
+  "enYuksek": "1.7",
+  "sonKod": 10700,
+  "sira": 9,
   "surumler": [
+    {
+      "no": "1.7",
+      "kod": 10700,
+      "durum": "yayinda",
+      "cihaz": "a52q",
+      "yayinTarihi": "2026-12-30T00:26:03Z",
+      "silinmeTarihi": null,
+      "boyut": 26394890,
+      "sha256": "49aa51a4d02e2b41f04029850ce988a5c044c85122078536574c0ee69a90b220",
+      "md5": "1b93912733abf595478314d04e18f582",
+      "klasorId": "a9a946ba-a82f-49d0-b6f6-8c900b6bffd1",
+      "link": "https://gofile.io/d/vjSWQJ8D",
+      "zip": {
+        "ad": "ON9_1.6-1.7_OTA_a52q.zip",
+        "id": "ddff9fd9-c07d-43e6-88c8-fbc760fef781"
+      },
+      "yenilikler": {
+        "ad": "Yenilikler_v1.7.txt",
+        "id": "a278164c-afcf-484e-a9d4-8666797b78bd",
+        "boyut": 848,
+        "tr": "- Canlı bulanıklık açıkken hızlı ayarlar panelinin arkası artık tamamen şeffaf kalmaz; koyu ve açık moda uygun yarı saydam bir zemin gelir.\n- Bu güncelleme boot.img'yi (çekirdek) de yeniler. Telefonda ON9 çekirdeği yerine başka bir çekirdek varsa kurulum bu adımı atlar: çekirdeğiniz korunur, ROM'un geri kalanı güncellenir.\n\nAyarlar ve veriler korunur. ON9 1.6 üzerine kurulur.",
+        "en": "- With live blur turned on, the area behind the quick settings panel is no longer fully transparent; it now has a semi-transparent background that matches dark and light mode.\n- This update also renews boot.img (the kernel). If the phone has another kernel instead of the ON9 kernel, the installer skips this step: your kernel is kept and the rest of the ROM is updated.\n\nSettings and data are kept. Installs over ON9 1.6."
+      },
+      "kucukZipler": [
+        {
+          "taban": 10600,
+          "ad": "ON9_1.6-1.7_OTA_a52q.zip",
+          "id": "ddff9fd9-c07d-43e6-88c8-fbc760fef781",
+          "boyut": 26394890,
+          "sha256": "49aa51a4d02e2b41f04029850ce988a5c044c85122078536574c0ee69a90b220",
+          "md5": "1b93912733abf595478314d04e18f582"
+        }
+      ]
+    },
     {
       "no": "1.6",
       "kod": 10600,
