@@ -1,8 +1,33 @@
 {
   "bicim": 1,
-  "sira": 9,
-  "son_kod": 10700,
+  "sira": 10,
+  "son_kod": 10800,
   "surumler": [
+    {
+      "ad": "1.8",
+      "kod": 10800,
+      "tarih": "2027-01-01",
+      "cihaz": "a52q",
+      "yenilikler": {
+        "tr": "- SIM Yöneticisi'nin eSIM bekleme penceresinde takılması ve SIM 2'nin görünmemesi düzeltildi.\n- Uygulama gizleme açılış sayacı kaldırıldı; özellikler artık açılışta doğrudan çalışıyor. Gizleme 3.4'teki tek listeye döndü: seçilen uygulamalar ana ekran dışındaki bütün uygulamalara \"kurulu değil\" görünür.\n- ON9 Ayarları > Ekran'a ana ekran animasyonu seçenekleri eklendi.\n- Game Booster göstergelerinin 0'da kalması düzeltildi.\n- Galeri'deki ses silgisi, video görüntüleyici ve düzenleyicide yeniden çalışıyor.\n- Arapça dil paketi listesi ve Galaxy Store'un \"bu telefon desteklenmiyor\" hatası için mağaza kimliği düzeltildi.\n- Samsung Pass'in \"Your device is rooted\" uyarısı giderildi: tamper kararı framework.jar boot classpath'te global olarak gölgeleniyor. 1.8 ilk sürümündeki SamsungPass/AuthFramework APK yamaları da yerinde. Galaxy Store güncellemeleri bu düzeltmeyi bozamaz; Knox sigortasına dokunulmaz.\n- ON9 Ayarları > Gizlilik'e \"Kök izlerini gizle\" eklendi: /data/adb uygulamalardan gizlenir, değişiklik yeniden başlatmada uygulanır.\n- Uygulama gizlemenin izleri de kapatıldı: gizlenen paketlerin Android/data ve Android/obb dizinleri diğer uygulamalara kapalı; PackageInstaller oturum doğrulaması da onları \"kurulu değil\" gibi görüyor.\n- Duck Denetleyicisi için System Properties düzeltmeleri: USB varsayılanı MTP; Build.VBMETA_PUBLIC_KEY_DIGEST artık gerçek vbmeta özetiyle tutarlı.\n\n- WhatsApp'ta video indirirken oluşan çökme giderildi: 64 bit libstagefright.so'da 255 baytlık tampona 512 bayt okuyan fread taşması, tampon boyundan bir eksik (254 bayt) okunacak şekilde düzeltildi.\n\nBu güncelleme boot ve dtbo dosyalarına dokunmaz. Ayarlar ve veriler korunur. 1.7'den gelenler tek paket olan ON9_1.7-1.8_OTA_a52q.zip dosyasını kullanır.",
+        "en": "- Fixed SIM Manager hanging in the eSIM waiting dialog and SIM 2 not showing.\n- The app-hiding boot counter was removed; features now work immediately after boot. Hiding is back to the single list from 3.4: selected apps look \"not installed\" to every app except the home screen.\n- Added home screen animation choices to ON9 Settings > Display.\n- Fixed Game Booster gauges staying at 0.\n- Audio Eraser in Gallery works again in the video viewer and editor.\n- Fixed the Arabic language pack list and the Galaxy Store \"this phone is not supported\" error via the store identity.\n- Fixed the Samsung Pass \"Your device is rooted\" warning: the tamper decision is shadowed globally in the framework.jar boot classpath. The SamsungPass/AuthFramework APK patches from the first 1.8 build are also present. Galaxy Store updates cannot break the fix; the Knox fuse is not touched.\n- Added \"Hide root traces\" under ON9 Settings > Privacy: /data/adb is hidden from apps; the change applies after a reboot.\n- App-hiding traces are closed too: hidden packages' Android/data and Android/obb directories are inaccessible to other apps; PackageInstaller session validation also treats them as \"not installed\".\n- System Properties fixes for Duck Detector: USB default is MTP; Build.VBMETA_PUBLIC_KEY_DIGEST now matches the real vbmeta digest.\n\n- Fixed WhatsApp crashing while downloading videos: the 64-bit libstagefright.so fread read 512 bytes into a 255-byte buffer; it now reads at most 254 bytes (buffer size minus one).\n\nThis update does not touch boot or dtbo. Settings and data are kept. Coming from ON9 1.7 use the single package ON9_1.7-1.8_OTA_a52q.zip."
+      },
+      "paket": {
+        "dosya": "ON9_1.7-1.8_OTA_a52q.zip",
+        "boyut": 6676232,
+        "sha256": "c994df9db40f1e870afc88701ee0335a949f24f22e2f035cc03379e07a18c5f0",
+        "gofile": "Su014971"
+      },
+      "yama": [
+        {
+          "kaynak_surum_kodu": 10700,
+          "dosya": "ON9_1.7-1.8_OTA_a52q.zip",
+          "boyut": 6676232,
+          "sha256": "c994df9db40f1e870afc88701ee0335a949f24f22e2f035cc03379e07a18c5f0",
+          "gofile": "Su014971"
+        }
+      ]
+    },
     {
       "ad": "1.7",
       "kod": 10700,
